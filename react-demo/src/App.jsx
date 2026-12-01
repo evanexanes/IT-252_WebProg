@@ -9,6 +9,7 @@ Date           Description                      Programmer name
 ======================================================================
 11/27/2026     Initial Implementation           EPPE
 12/01/2026     Changed heading, added docs      EPPE
+12/01/2026     Configured Tailwind CSS          EPPE
 ======================================================================
 */
 
@@ -32,7 +33,9 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Adding React JS Demo</h1>
+          <h1 className="text-4xl sm:text-5xl font-bold tracking-tight text-purple-600 dark:text-purple-400 my-6">
+            Adding React JS Demo
+          </h1>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
