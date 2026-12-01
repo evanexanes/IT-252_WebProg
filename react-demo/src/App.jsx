@@ -1,14 +1,30 @@
+/*
+Program name: App.jsx
+Description: Root component of the React demo. It shows the hero section with a click
+   counter, then the documentation and community links.
+Author: Exanes, Evan Prens
+Date Compiled: 11/27/2026
+======================================================================
+Date           Description                      Programmer name
+======================================================================
+11/27/2026     Initial Implementation           EPPE
+12/01/2026     Changed heading, added docs      EPPE
+======================================================================
+*/
+
 import { useState } from 'react'
 import heroImg from './assets/hero.png'
 import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import './App.css'
 
+// The page's only component. It keeps the click count and returns the whole layout.
 function App() {
   const [count, setCount] = useState(0)
 
   return (
     <>
+      {/* Hero images, page heading and the counter button */}
       <section id="center">
         <div className="hero">
           <img src={heroImg} className="base" width="170" height="179" alt="" />
@@ -16,7 +32,7 @@ function App() {
           <img src={viteLogo} className="vite" alt="Vite logo" />
         </div>
         <div>
-          <h1>Get started</h1>
+          <h1>Adding React JS Demo</h1>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
@@ -32,7 +48,9 @@ function App() {
 
       <div className="ticks"></div>
 
+      {/* Two columns of outside links */}
       <section id="next-steps">
+        {/* Vite and React documentation */}
         <div id="docs">
           <svg className="icon" role="presentation" aria-hidden="true">
             <use href="/icons.svg#documentation-icon"></use>
@@ -54,6 +72,7 @@ function App() {
             </li>
           </ul>
         </div>
+        {/* Vite community pages */}
         <div id="social">
           <svg className="icon" role="presentation" aria-hidden="true">
             <use href="/icons.svg#social-icon"></use>
@@ -113,6 +132,7 @@ function App() {
         </div>
       </section>
 
+      {/* Closing divider and bottom spacing */}
       <div className="ticks"></div>
       <section id="spacer"></section>
     </>
